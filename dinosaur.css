@@ -96,8 +96,9 @@ body {
     z-index: 1001;
   }
 img{
-   position: absolute;
+
    position: relative;
+   top : 10px;
     width: 30px;
     height: 30px;
 }
