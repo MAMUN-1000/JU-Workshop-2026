@@ -67,6 +67,7 @@ function moveTree() {
         const randomHeight = Math.floor(Math.random() * 20) + 50;
         tree.style.height = randomHeight + "px";
         tree.style.width = 48 * (randomHeight / 100) + "px";
+        const treePosition = Math.floor(Math.random() * 400) + 600;
       }
       else {
         tree.style.height = "50px";
@@ -204,6 +205,7 @@ function startScore() {
     if (gameOver) return;
 
     score += 1;
+   
     updateScoreDisplay();
   }, 100); // 0.1 seconds = 100ms
 }
