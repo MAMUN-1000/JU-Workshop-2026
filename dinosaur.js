@@ -17,8 +17,11 @@ let scoreIntervalId = null;
 let treePosition = 600;
 let treeIntervalId = null;
 
-let life=1;  
-   
+  let life=1;
+ 
+   if(Collision()){
+    life=life-1;
+   }
 restartBtn.style.display = "none";
 
 // Handle jump
@@ -207,14 +210,20 @@ function startScore() {
     if (gameOver) return;
 
     score += 1;
-     if(score%500==0){
-      life=life+1;
-    }
-    while(life<5 && life!=0){
-     <img src="C:\Users\rokib\developments\ju_1\JU-Workshop-2026\images\full_life.png">
-    }
-   
   
+    if(score%500==0){
+    life=life+1;
+  }
+
+  if(Collision()){
+    life=life-1;
+  }
+  if(life==0)
+{
+  restart();
+  console.log("game over");
+}
+
     updateScoreDisplay();
   }, 100); // 0.1 seconds = 100ms
 }
