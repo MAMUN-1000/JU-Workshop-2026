@@ -67,6 +67,7 @@ function moveTree() {
         const randomHeight = Math.floor(Math.random() * 20) + 50;
         tree.style.height = randomHeight + "px";
         tree.style.width = 48 * (randomHeight / 100) + "px";
+
       }
       else {
         tree.style.height = "50px";
@@ -204,6 +205,9 @@ function startScore() {
     if (gameOver) return;
 
     score += 1;
+    if(score%100==0){
+      runSpeed=runSpeed+1;
+    }
     updateScoreDisplay();
   }, 100); // 0.1 seconds = 100ms
 }
@@ -256,5 +260,7 @@ function restartGame() {
 // Add restart button event listener
 restartBtn.addEventListener("click", restartGame);
 
-checkCollision();
+
+  checkCollision();
+
 startScore();
