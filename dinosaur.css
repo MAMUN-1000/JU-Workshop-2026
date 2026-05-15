@@ -95,3 +95,9 @@ body {
     font-size: 12px;
     z-index: 1001;
   }
+img{
+   position: absolute;
+   position: relative;
+    width: 30px;
+    height: 30px;
+}
